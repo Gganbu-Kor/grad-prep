@@ -23,3 +23,7 @@ SBD/
 *.mat
 *.png
 !resources/**/*.png
+
+# 학습된 모델 가중치 (용량 큼)
+smallNetSaved
+kmnist_data/
