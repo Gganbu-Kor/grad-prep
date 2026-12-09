@@ -8,3 +8,18 @@ __pycache__/
 03_timeseries-project/data/
 *.pt
 *.pth
+
+# 강의 코드가 내려받는 데이터셋 (용량 큼, 다시 받을 수 있음)
+mnist_data/
+cifar_data/
+cifar_10data/
+cifar-10-batches-py/
+cifar-10-python.tar.gz
+MNIST/
+VOCdevkit/
+SBD/
+*.tar
+*.tgz
+*.mat
+*.png
+!resources/**/*.png
